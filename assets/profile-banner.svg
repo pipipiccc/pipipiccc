@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="212" viewBox="0 0 920 212" role="img" aria-labelledby="title desc">
+  <title id="title">JoeChen</title>
+  <desc id="desc">Python, AI Agent and GIS Utility Network. A navy and teal banner with a schematic network.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="80%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0b1a2b"/><stop offset="1" stop-color="#0e3a40"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#80d4c9" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="card"><rect width="920" height="212" rx="19"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="920" height="212" fill="url(#bg)"/>
+    <path fill="url(#grid)" d="M554 0H920V212H554z"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M594 166h44l44-44h67l45-46h68 M682 122V67l30-30h44 M749 122v34l32 31h67" stroke="#6fd8c8" stroke-width="2.5" opacity=".87"/>
+      <path d="M622 49h27l33 33 M794 76V44h68 M848 187l33-33v-41" stroke="#6fd8c8" stroke-width="1.6" opacity=".46"/>
+    </g>
+    <g fill="#12343b" stroke="#86e6d4" stroke-width="2.4">
+      <circle cx="638" cy="166" r="5"/><circle cx="682" cy="122" r="7"/>
+      <circle cx="749" cy="122" r="5"/><circle cx="794" cy="76" r="7"/>
+      <circle cx="862" cy="76" r="4"/><circle cx="756" cy="37" r="4"/><circle cx="848" cy="187" r="5"/>
+    </g>
+    <text x="48" y="52" fill="#8ce6d6" font-family="monospace" font-size="17" letter-spacing="3">DEVELOPER PROFILE</text>
+    <text x="46" y="117" fill="#f6fbff" font-family="system-ui, sans-serif" font-size="62" font-weight="700">JoeChen</text>
+    <text x="49" y="159" fill="#d8eee9" font-family="system-ui, sans-serif" font-size="27">Python · AI Agent · GIS Utility Network</text>
+    <path d="M49 181h31" stroke="#79dccd" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
